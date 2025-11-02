@@ -1,0 +1,183 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+</style>
+
+html,body{
+    margin: :0;
+    padding:0;
+    font-family: "Open Sans", sans-serif;
+}
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  background-color: rgb(0, 17, 25);
+}
+
+li {
+    float: center;
+}
+
+ul li a {
+  display: block;
+  color: white;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: underline;
+}
+
+ul li a:hover:not(.active) {
+  background-color: #111111;
+}
+
+ul li a.active {
+  background-color: rgb(41, 106, 115);
+}
+
+header {
+    background-image: url("kristaps-ungurs-XD5oKCerKCQ-unsplash.jpg");
+    background-position: center;
+    background-size: cover;
+}
+.Osaaminen {
+    background-image: url("kristaps-ungurs-XD5oKCerKCQ-unsplash.jpg");
+    background-position: center;
+    background-size: cover;
+}
+.Yhteystiedot {
+    background-image: url("kristaps-ungurs-XD5oKCerKCQ-unsplash.jpg");
+    background-position: center;
+    background-size: cover;
+}
+header h1 {
+    font-size: 60px;
+    text-align: center;
+    color: white;
+    padding: 150px 10px 150px 10px;
+    margin: 0;
+}
+section {
+    width: 90%;
+    margin: auto;
+    font-size: 19px;
+}
+.lead1{
+    font-size: 40px;
+}
+
+.lead {
+    font-size: 40px;
+    text-decoration: underline;
+}
+.luettelo {
+    font-size: 25px;
+    }
+
+
+.quote {
+    font-size: 30px;
+    text-align: center;
+    color: rgb(47, 144, 145) ;
+    padding: 30px;
+
+}
+
+section img {
+    width: 100%;
+    padding: 20px 0px 20px 0px;
+}
+
+
+.row {
+    width: 90%;
+    margin: auto;
+    font-size: 19px;
+    }
+
+
+/* /Clear floats after the columns */
+.row::after {
+    content: "";
+    display: table;
+    clear: both;
+}
+
+
+footer{
+    background-color: rgb(47, 144, 145);
+    margin-top: 40px;
+}
+footer p {
+    color:white;
+    text-align: center;
+    padding: 20px;
+    margin: 0px;
+}
+
+@media only screen and (min-width: 650px) {
+
+    li {
+        float: left;
+    }
+    section  {
+        width: 75%;
+    }
+
+    header h1 {
+    padding: 200px 10px 200px 10px;
+}
+
+    .quote {
+    font-size: 40px;
+    }
+
+    .row {
+    width: 90%;
+    margin: auto;
+
+}
+
+
+    .colum {
+    float: left;
+    width: 45%;
+    padding-right: 5%;
+}
+
+
+ 
+/* /Clear floats after the columns */
+.row::after {
+    content: "";
+    display: table;
+    clear: both;
+}
+}
+
+
+
+
+@media only screen and (min-width: 1025px) {
+
+    section {
+        width: 55%;
+}
+    header h1 {
+    font-size: 70px;
+}
+    .row {
+    width: 95%;
+    margin: auto;
+}
+
+    .colum {
+    float: left;
+    width: 45%;
+    padding-right: 5%;
+}
+/* /Clear floats after the columns */
+.row::after {
+    content: "";
+    display: table;
+    clear: both;
+}
+}
